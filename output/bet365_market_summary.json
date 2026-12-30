@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T19:56:57.742103+00:00",
+  "generated_at": "2026-12-30T06:23:54.833138+00:00",
   "events_queried": 80,
   "observations": 0,
   "unique_markets": 0,
   "top_markets": [],
   "provider_event_metadata": {
-    "events_total": 455,
+    "events_total": 488,
     "prioritized_events": 80,
-    "rows_with_sport": 455,
-    "rows_with_league": 455,
+    "rows_with_sport": 488,
+    "rows_with_league": 488,
     "prioritized_with_sport": 80,
     "prioritized_with_league": 80,
     "top_sports": [
       [
         "{'name': 'Football', 'slug': 'football'}",
-        455
+        488
       ]
     ],
     "top_leagues": [
@@ -32,19 +32,19 @@
       ],
       [
         "{'name': 'England - Premier League', 'slug': 'england-premier-league'}",
-        18
-      ],
-      [
-        "{'name': 'England - Championship', 'slug': 'england-championship'}",
-        14
-      ],
-      [
-        "{'name': 'England - League One', 'slug': 'england-league-one'}",
-        13
+        17
       ],
       [
         "{'name': 'Germany - Bundesliga', 'slug': 'germany-bundesliga'}",
         13
+      ],
+      [
+        "{'name': 'England - Championship', 'slug': 'england-championship'}",
+        12
+      ],
+      [
+        "{'name': 'England - League One', 'slug': 'england-league-one'}",
+        12
       ],
       [
         "{'name': 'England - League Two', 'slug': 'england-league-two'}",
@@ -151,7 +151,11 @@
         7
       ],
       [
-        "{'name': 'Portugal - Liga Portugal', 'slug': 'portugal-liga-portugal'}",
+        "{'name': 'Jamaica - Premier League', 'slug': 'jamaica-premier-league'}",
+        6
+      ],
+      [
+        "{'name': 'Turkiye - U19 League', 'slug': 'turkiye-u19-league'}",
         6
       ],
       [
@@ -160,6 +164,10 @@
       ],
       [
         "{'name': 'Oman - Omani League', 'slug': 'oman-omani-league'}",
+        5
+      ],
+      [
+        "{'name': 'Portugal - Liga Portugal', 'slug': 'portugal-liga-portugal'}",
         5
       ],
       [
@@ -183,6 +191,18 @@
         4
       ],
       [
+        "{'name': 'Hong Kong, China - Premier League', 'slug': 'hong-kong-china-premier-league'}",
+        4
+      ],
+      [
+        "{'name': 'Israel - Liga Al, Women', 'slug': 'israel-liga-al-women'}",
+        4
+      ],
+      [
+        "{'name': 'Mauritania - Super D1', 'slug': 'mauritania-super-d1'}",
+        4
+      ],
+      [
         "{'name': 'Algeria - Ligue 1', 'slug': 'algeria-ligue-1'}",
         3
       ],
@@ -195,86 +215,138 @@
         3
       ],
       [
-        "{'name': 'Israel - Premier League', 'slug': 'israel-premier-league'}",
+        "{'name': 'International Clubs - Club Friendly Games', 'slug': 'international-clubs-club-friendly-games'}",
         3
-      ],
-      [
-        "{'name': 'Portugal - Liga Portugal 2', 'slug': 'portugal-liga-portugal-2'}",
-        3
-      ],
-      [
-        "{'name': 'Saudi Arabia - Division 1', 'slug': 'saudi-arabia-division-1'}",
-        3
-      ],
-      [
-        "{'name': 'Thailand - Thai League 1', 'slug': 'thailand-thai-league-1'}",
-        3
-      ],
-      [
-        "{'name': 'United Arab Emirates - Pro League', 'slug': 'united-arab-emirates-pro-league'}",
-        3
-      ],
-      [
-        "{'name': 'Algeria - Ligue 2, Centre-West', 'slug': 'algeria-ligue-2-centre-west'}",
-        2
       ]
     ],
     "event_key_counts": [
       [
         "away",
-        455
+        488
       ],
       [
         "date",
-        455
+        488
       ],
       [
         "home",
-        455
+        488
       ],
       [
         "id",
-        455
+        488
       ],
       [
         "league",
-        455
+        488
       ],
       [
         "scores",
-        455
+        488
       ],
       [
         "sport",
-        455
+        488
       ],
       [
         "status",
-        455
+        488
       ],
       [
         "awayId",
-        454
+        475
       ],
       [
         "homeId",
-        454
+        475
       ]
     ],
     "samples": [
       {
-        "id": 72340224,
-        "home": "Birmingham City",
-        "away": "Cardiff City",
+        "id": 15090284425,
+        "home": "Juba Sangha",
+        "away": "Royal Rangers",
         "sport": {
           "name": "Football",
           "slug": "football"
         },
         "league": {
-          "name": "England - Championship",
-          "slug": "england-championship"
+          "name": "India - Delhi Premier League",
+          "slug": "india-delhi-premier-league"
         },
-        "date": "2026-12-29T20:00:00Z",
+        "date": "2026-12-30T06:30:00Z",
+        "keys": [
+          "away",
+          "date",
+          "home",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 13938559648,
+        "home": "Ayutthaya PK",
+        "away": "Ratchaburi",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Thailand - League Cup",
+          "slug": "thailand-league-cup"
+        },
+        "date": "2026-12-30T08:00:00Z",
+        "keys": [
+          "away",
+          "date",
+          "home",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 13097398136,
+        "home": "Kirivong Soksen Chey",
+        "away": "Life FC SihanoukVille",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Cambodia - Cup",
+          "slug": "cambodia-cup"
+        },
+        "date": "2026-12-30T08:00:00Z",
+        "keys": [
+          "away",
+          "date",
+          "home",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 78121436,
+        "home": "Jordan U20",
+        "away": "Lebanon U20",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "International Youth - U20 Friendly Games",
+          "slug": "international-youth-u20-friendly-games"
+        },
+        "date": "2026-12-30T08:30:00Z",
         "keys": [
           "away",
           "awayId",
@@ -289,96 +361,18 @@
         ]
       },
       {
-        "id": 72341548,
-        "home": "Reading FC",
-        "away": "Peterborough United",
+        "id": 72897484,
+        "home": "Brisbane Roar FC",
+        "away": "Perth Glory FC",
         "sport": {
           "name": "Football",
           "slug": "football"
         },
         "league": {
-          "name": "England - League One",
-          "slug": "england-league-one"
+          "name": "Australia - A-League",
+          "slug": "australia-a-league"
         },
-        "date": "2026-12-29T20:00:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 72221542,
-        "home": "Everton FC",
-        "away": "Manchester City",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "England - Premier League",
-          "slug": "england-premier-league"
-        },
-        "date": "2026-12-29T20:15:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 72340238,
-        "home": "Southampton FC",
-        "away": "West Ham United",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "England - Championship",
-          "slug": "england-championship"
-        },
-        "date": "2026-12-29T20:15:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 72531104,
-        "home": "SL Benfica",
-        "away": "Sporting CP",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "Portugal - Liga Portugal",
-          "slug": "portugal-liga-portugal"
-        },
-        "date": "2026-12-29T20:45:00Z",
+        "date": "2026-12-30T08:40:00Z",
         "keys": [
           "away",
           "awayId",
