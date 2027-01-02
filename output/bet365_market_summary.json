@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:51:18.515722+00:00",
+  "generated_at": "2027-01-02T06:10:48.828898+00:00",
   "events_queried": 80,
   "observations": 0,
   "unique_markets": 0,
@@ -19,20 +19,12 @@
     ],
     "top_leagues": [
       [
-        "{'name': 'England - Premier League', 'slug': 'england-premier-league'}",
-        20
-      ],
-      [
         "{'name': 'Italy - Serie A', 'slug': 'italy-serie-a'}",
         20
       ],
       [
-        "{'name': 'Spain - LaLiga', 'slug': 'spain-laliga'}",
-        14
-      ],
-      [
-        "{'name': 'England - FA Cup', 'slug': 'england-fa-cup'}",
-        13
+        "{'name': 'England - Premier League', 'slug': 'england-premier-league'}",
+        19
       ],
       [
         "{'name': 'England Amateur - National League North', 'slug': 'england-amateur-national-league-north'}",
@@ -40,6 +32,10 @@
       ],
       [
         "{'name': 'England Amateur - National League South', 'slug': 'england-amateur-national-league-south'}",
+        12
+      ],
+      [
+        "{'name': 'Spain - LaLiga', 'slug': 'spain-laliga'}",
         12
       ],
       [
@@ -57,6 +53,10 @@
       [
         "{'name': 'Spain - LaLiga 2', 'slug': 'spain-laliga-2'}",
         11
+      ],
+      [
+        "{'name': 'Egypt - Premier League', 'slug': 'egypt-premier-league'}",
+        10
       ],
       [
         "{'name': 'England - National League', 'slug': 'england-national-league'}",
@@ -95,7 +95,11 @@
         9
       ],
       [
-        "{'name': 'Egypt - Premier League', 'slug': 'egypt-premier-league'}",
+        "{'name': 'Algeria - Ligue 1', 'slug': 'algeria-ligue-1'}",
+        8
+      ],
+      [
+        "{'name': 'England - FA Cup', 'slug': 'england-fa-cup'}",
         8
       ],
       [
@@ -115,19 +119,7 @@
         7
       ],
       [
-        "{'name': 'England - League One', 'slug': 'england-league-one'}",
-        7
-      ],
-      [
-        "{'name': 'Germany - Bundesliga', 'slug': 'germany-bundesliga'}",
-        7
-      ],
-      [
         "{'name': 'Israel - Premier League', 'slug': 'israel-premier-league'}",
-        7
-      ],
-      [
-        "{'name': 'Mexico - Liga MX, Clausura', 'slug': 'mexico-liga-mx-clausura'}",
         7
       ],
       [
@@ -137,10 +129,6 @@
       [
         "{'name': 'United Arab Emirates - Pro League', 'slug': 'united-arab-emirates-pro-league'}",
         7
-      ],
-      [
-        "{'name': 'England - League Two', 'slug': 'england-league-two'}",
-        6
       ],
       [
         "{'name': 'Northern Ireland - Premiership', 'slug': 'northern-ireland-premiership'}",
@@ -155,15 +143,23 @@
         6
       ],
       [
+        "{'name': 'Algeria - U20 Ligue', 'slug': 'algeria-u20-ligue'}",
+        5
+      ],
+      [
+        "{'name': 'Cambodia - Cambodian Premier League', 'slug': 'cambodia-cambodian-premier-league'}",
+        5
+      ],
+      [
+        "{'name': 'Cameroon - Elite One', 'slug': 'cameroon-elite-one'}",
+        5
+      ],
+      [
         "{'name': 'Cyprus - 2nd Division', 'slug': 'cyprus-2nd-division'}",
         5
       ],
       [
-        "{'name': 'Italy - Serie B', 'slug': 'italy-serie-b'}",
-        5
-      ],
-      [
-        "{'name': 'Netherlands - Eredivisie', 'slug': 'netherlands-eredivisie'}",
+        "{'name': 'England - League One', 'slug': 'england-league-one'}",
         5
       ],
       [
@@ -183,19 +179,11 @@
         5
       ],
       [
-        "{'name': 'Algeria - U20 Ligue', 'slug': 'algeria-u20-ligue'}",
-        4
-      ],
-      [
-        "{'name': 'Australia - A-League', 'slug': 'australia-a-league'}",
-        4
-      ],
-      [
         "{'name': 'England Amateur - Northern Premier League, Division One East', 'slug': 'england-amateur-northern-premier-league-division-one-east'}",
         4
       ],
       [
-        "{'name': 'Greece - Super League', 'slug': 'greece-super-league'}",
+        "{'name': 'Italy - Primavera 1', 'slug': 'italy-primavera-1'}",
         4
       ],
       [
@@ -211,11 +199,23 @@
         4
       ],
       [
+        "{'name': 'Portugal - Liga 3, Group B', 'slug': 'portugal-liga-3-group-b'}",
+        4
+      ],
+      [
         "{'name': 'Portugal - Liga Portugal', 'slug': 'portugal-liga-portugal'}",
         4
       ],
       [
         "{'name': 'Senegal - Ligue 1', 'slug': 'senegal-ligue-1'}",
+        4
+      ],
+      [
+        "{'name': 'Spain Amateur - Tercera Federacion, Group 9', 'slug': 'spain-amateur-tercera-federacion-group-9'}",
+        4
+      ],
+      [
+        "{'name': 'Tunisia - Ligue 1', 'slug': 'tunisia-ligue-1'}",
         4
       ]
     ],
@@ -254,118 +254,14 @@
       ],
       [
         "awayId",
-        497
+        487
       ],
       [
         "homeId",
-        497
+        487
       ]
     ],
     "samples": [
-      {
-        "id": 72221566,
-        "home": "Leeds United",
-        "away": "Everton FC",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "England - Premier League",
-          "slug": "england-premier-league"
-        },
-        "date": "2027-01-01T20:00:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 72897492,
-        "home": "Wellington Phoenix FC",
-        "away": "Newcastle United Jets",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "Australia - A-League",
-          "slug": "australia-a-league"
-        },
-        "date": "2027-01-02T04:00:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 73928228,
-        "home": "Sydney FC",
-        "away": "Brisbane Roar FC",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "Australia - A-League, Women",
-          "slug": "australia-a-league-women"
-        },
-        "date": "2027-01-02T05:50:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
-      {
-        "id": 73928230,
-        "home": "Canberra United FC",
-        "away": "Melbourne Victory",
-        "sport": {
-          "name": "Football",
-          "slug": "football"
-        },
-        "league": {
-          "name": "Australia - A-League, Women",
-          "slug": "australia-a-league-women"
-        },
-        "date": "2027-01-02T06:00:00Z",
-        "keys": [
-          "away",
-          "awayId",
-          "date",
-          "home",
-          "homeId",
-          "id",
-          "league",
-          "scores",
-          "sport",
-          "status"
-        ]
-      },
       {
         "id": 73296556,
         "home": "Eastern District",
@@ -379,6 +275,110 @@
           "slug": "hong-kong-china-premier-league"
         },
         "date": "2027-01-02T07:00:00Z",
+        "keys": [
+          "away",
+          "awayId",
+          "date",
+          "home",
+          "homeId",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 73928232,
+        "home": "Western Sydney Wanderers",
+        "away": "Adelaide United FC",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Australia - A-League, Women",
+          "slug": "australia-a-league-women"
+        },
+        "date": "2027-01-02T07:00:00Z",
+        "keys": [
+          "away",
+          "awayId",
+          "date",
+          "home",
+          "homeId",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 78121768,
+        "home": "Taichung Blue Whale",
+        "away": "Taipei Xiongzan",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Chinese Taipei - Mulan Football League, Women",
+          "slug": "chinese-taipei-mulan-football-league-women"
+        },
+        "date": "2027-01-02T07:30:00Z",
+        "keys": [
+          "away",
+          "awayId",
+          "date",
+          "home",
+          "homeId",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 28551915724,
+        "home": "MC Ouled Yaiche U20",
+        "away": "USM Blida U20",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Algeria - U20 Ligue",
+          "slug": "algeria-u20-ligue"
+        },
+        "date": "2027-01-02T08:00:00Z",
+        "keys": [
+          "away",
+          "awayId",
+          "date",
+          "home",
+          "homeId",
+          "id",
+          "league",
+          "scores",
+          "sport",
+          "status"
+        ]
+      },
+      {
+        "id": 32274892890,
+        "home": "ES Mostaganem U20",
+        "away": "CR Temouchent U20",
+        "sport": {
+          "name": "Football",
+          "slug": "football"
+        },
+        "league": {
+          "name": "Algeria - U20 Ligue",
+          "slug": "algeria-u20-ligue"
+        },
+        "date": "2027-01-02T08:00:00Z",
         "keys": [
           "away",
           "awayId",

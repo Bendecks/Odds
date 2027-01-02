@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:51:59.268890+00:00",
+  "generated_at": "2027-01-02T06:11:20.371629+00:00",
   "mode": "PAPER",
   "decision": "NO BET",
   "reason": "Ingen frisk verificeret Bet365-pris med eksakt event-identitet passerer reference-, edge- og EV-krav samt aktive indsatskrav.",
@@ -14,7 +14,7 @@
     "positive_edge_rows": 0,
     "ev_ready_rows": 0,
     "qualified_now_rows": 0,
-    "decision_runs_recorded": 245
+    "decision_runs_recorded": 246
   },
   "funnel_diagnostics": {
     "by_market": {
@@ -35,7 +35,7 @@
     }
   },
   "provider": {
-    "generated_at": "2027-01-01T19:51:18.515722+00:00",
+    "generated_at": "2027-01-02T06:10:48.828898+00:00",
     "available": true,
     "bet365_events_available": 500,
     "events_queried": 80,
@@ -54,20 +54,12 @@
       ],
       "top_leagues": [
         [
-          "{'name': 'England - Premier League', 'slug': 'england-premier-league'}",
-          20
-        ],
-        [
           "{'name': 'Italy - Serie A', 'slug': 'italy-serie-a'}",
           20
         ],
         [
-          "{'name': 'Spain - LaLiga', 'slug': 'spain-laliga'}",
-          14
-        ],
-        [
-          "{'name': 'England - FA Cup', 'slug': 'england-fa-cup'}",
-          13
+          "{'name': 'England - Premier League', 'slug': 'england-premier-league'}",
+          19
         ],
         [
           "{'name': 'England Amateur - National League North', 'slug': 'england-amateur-national-league-north'}",
@@ -75,6 +67,10 @@
         ],
         [
           "{'name': 'England Amateur - National League South', 'slug': 'england-amateur-national-league-south'}",
+          12
+        ],
+        [
+          "{'name': 'Spain - LaLiga', 'slug': 'spain-laliga'}",
           12
         ],
         [
@@ -92,6 +88,10 @@
         [
           "{'name': 'Spain - LaLiga 2', 'slug': 'spain-laliga-2'}",
           11
+        ],
+        [
+          "{'name': 'Egypt - Premier League', 'slug': 'egypt-premier-league'}",
+          10
         ],
         [
           "{'name': 'England - National League', 'slug': 'england-national-league'}",
@@ -130,7 +130,11 @@
           9
         ],
         [
-          "{'name': 'Egypt - Premier League', 'slug': 'egypt-premier-league'}",
+          "{'name': 'Algeria - Ligue 1', 'slug': 'algeria-ligue-1'}",
+          8
+        ],
+        [
+          "{'name': 'England - FA Cup', 'slug': 'england-fa-cup'}",
           8
         ],
         [
@@ -150,19 +154,7 @@
           7
         ],
         [
-          "{'name': 'England - League One', 'slug': 'england-league-one'}",
-          7
-        ],
-        [
-          "{'name': 'Germany - Bundesliga', 'slug': 'germany-bundesliga'}",
-          7
-        ],
-        [
           "{'name': 'Israel - Premier League', 'slug': 'israel-premier-league'}",
-          7
-        ],
-        [
-          "{'name': 'Mexico - Liga MX, Clausura', 'slug': 'mexico-liga-mx-clausura'}",
           7
         ],
         [
@@ -172,10 +164,6 @@
         [
           "{'name': 'United Arab Emirates - Pro League', 'slug': 'united-arab-emirates-pro-league'}",
           7
-        ],
-        [
-          "{'name': 'England - League Two', 'slug': 'england-league-two'}",
-          6
         ],
         [
           "{'name': 'Northern Ireland - Premiership', 'slug': 'northern-ireland-premiership'}",
@@ -190,15 +178,23 @@
           6
         ],
         [
+          "{'name': 'Algeria - U20 Ligue', 'slug': 'algeria-u20-ligue'}",
+          5
+        ],
+        [
+          "{'name': 'Cambodia - Cambodian Premier League', 'slug': 'cambodia-cambodian-premier-league'}",
+          5
+        ],
+        [
+          "{'name': 'Cameroon - Elite One', 'slug': 'cameroon-elite-one'}",
+          5
+        ],
+        [
           "{'name': 'Cyprus - 2nd Division', 'slug': 'cyprus-2nd-division'}",
           5
         ],
         [
-          "{'name': 'Italy - Serie B', 'slug': 'italy-serie-b'}",
-          5
-        ],
-        [
-          "{'name': 'Netherlands - Eredivisie', 'slug': 'netherlands-eredivisie'}",
+          "{'name': 'England - League One', 'slug': 'england-league-one'}",
           5
         ],
         [
@@ -218,19 +214,11 @@
           5
         ],
         [
-          "{'name': 'Algeria - U20 Ligue', 'slug': 'algeria-u20-ligue'}",
-          4
-        ],
-        [
-          "{'name': 'Australia - A-League', 'slug': 'australia-a-league'}",
-          4
-        ],
-        [
           "{'name': 'England Amateur - Northern Premier League, Division One East', 'slug': 'england-amateur-northern-premier-league-division-one-east'}",
           4
         ],
         [
-          "{'name': 'Greece - Super League', 'slug': 'greece-super-league'}",
+          "{'name': 'Italy - Primavera 1', 'slug': 'italy-primavera-1'}",
           4
         ],
         [
@@ -246,11 +234,23 @@
           4
         ],
         [
+          "{'name': 'Portugal - Liga 3, Group B', 'slug': 'portugal-liga-3-group-b'}",
+          4
+        ],
+        [
           "{'name': 'Portugal - Liga Portugal', 'slug': 'portugal-liga-portugal'}",
           4
         ],
         [
           "{'name': 'Senegal - Ligue 1', 'slug': 'senegal-ligue-1'}",
+          4
+        ],
+        [
+          "{'name': 'Spain Amateur - Tercera Federacion, Group 9', 'slug': 'spain-amateur-tercera-federacion-group-9'}",
+          4
+        ],
+        [
+          "{'name': 'Tunisia - Ligue 1', 'slug': 'tunisia-ligue-1'}",
           4
         ]
       ],
@@ -289,118 +289,14 @@
         ],
         [
           "awayId",
-          497
+          487
         ],
         [
           "homeId",
-          497
+          487
         ]
       ],
       "samples": [
-        {
-          "id": 72221566,
-          "home": "Leeds United",
-          "away": "Everton FC",
-          "sport": {
-            "name": "Football",
-            "slug": "football"
-          },
-          "league": {
-            "name": "England - Premier League",
-            "slug": "england-premier-league"
-          },
-          "date": "2027-01-01T20:00:00Z",
-          "keys": [
-            "away",
-            "awayId",
-            "date",
-            "home",
-            "homeId",
-            "id",
-            "league",
-            "scores",
-            "sport",
-            "status"
-          ]
-        },
-        {
-          "id": 72897492,
-          "home": "Wellington Phoenix FC",
-          "away": "Newcastle United Jets",
-          "sport": {
-            "name": "Football",
-            "slug": "football"
-          },
-          "league": {
-            "name": "Australia - A-League",
-            "slug": "australia-a-league"
-          },
-          "date": "2027-01-02T04:00:00Z",
-          "keys": [
-            "away",
-            "awayId",
-            "date",
-            "home",
-            "homeId",
-            "id",
-            "league",
-            "scores",
-            "sport",
-            "status"
-          ]
-        },
-        {
-          "id": 73928228,
-          "home": "Sydney FC",
-          "away": "Brisbane Roar FC",
-          "sport": {
-            "name": "Football",
-            "slug": "football"
-          },
-          "league": {
-            "name": "Australia - A-League, Women",
-            "slug": "australia-a-league-women"
-          },
-          "date": "2027-01-02T05:50:00Z",
-          "keys": [
-            "away",
-            "awayId",
-            "date",
-            "home",
-            "homeId",
-            "id",
-            "league",
-            "scores",
-            "sport",
-            "status"
-          ]
-        },
-        {
-          "id": 73928230,
-          "home": "Canberra United FC",
-          "away": "Melbourne Victory",
-          "sport": {
-            "name": "Football",
-            "slug": "football"
-          },
-          "league": {
-            "name": "Australia - A-League, Women",
-            "slug": "australia-a-league-women"
-          },
-          "date": "2027-01-02T06:00:00Z",
-          "keys": [
-            "away",
-            "awayId",
-            "date",
-            "home",
-            "homeId",
-            "id",
-            "league",
-            "scores",
-            "sport",
-            "status"
-          ]
-        },
         {
           "id": 73296556,
           "home": "Eastern District",
@@ -414,6 +310,110 @@
             "slug": "hong-kong-china-premier-league"
           },
           "date": "2027-01-02T07:00:00Z",
+          "keys": [
+            "away",
+            "awayId",
+            "date",
+            "home",
+            "homeId",
+            "id",
+            "league",
+            "scores",
+            "sport",
+            "status"
+          ]
+        },
+        {
+          "id": 73928232,
+          "home": "Western Sydney Wanderers",
+          "away": "Adelaide United FC",
+          "sport": {
+            "name": "Football",
+            "slug": "football"
+          },
+          "league": {
+            "name": "Australia - A-League, Women",
+            "slug": "australia-a-league-women"
+          },
+          "date": "2027-01-02T07:00:00Z",
+          "keys": [
+            "away",
+            "awayId",
+            "date",
+            "home",
+            "homeId",
+            "id",
+            "league",
+            "scores",
+            "sport",
+            "status"
+          ]
+        },
+        {
+          "id": 78121768,
+          "home": "Taichung Blue Whale",
+          "away": "Taipei Xiongzan",
+          "sport": {
+            "name": "Football",
+            "slug": "football"
+          },
+          "league": {
+            "name": "Chinese Taipei - Mulan Football League, Women",
+            "slug": "chinese-taipei-mulan-football-league-women"
+          },
+          "date": "2027-01-02T07:30:00Z",
+          "keys": [
+            "away",
+            "awayId",
+            "date",
+            "home",
+            "homeId",
+            "id",
+            "league",
+            "scores",
+            "sport",
+            "status"
+          ]
+        },
+        {
+          "id": 28551915724,
+          "home": "MC Ouled Yaiche U20",
+          "away": "USM Blida U20",
+          "sport": {
+            "name": "Football",
+            "slug": "football"
+          },
+          "league": {
+            "name": "Algeria - U20 Ligue",
+            "slug": "algeria-u20-ligue"
+          },
+          "date": "2027-01-02T08:00:00Z",
+          "keys": [
+            "away",
+            "awayId",
+            "date",
+            "home",
+            "homeId",
+            "id",
+            "league",
+            "scores",
+            "sport",
+            "status"
+          ]
+        },
+        {
+          "id": 32274892890,
+          "home": "ES Mostaganem U20",
+          "away": "CR Temouchent U20",
+          "sport": {
+            "name": "Football",
+            "slug": "football"
+          },
+          "league": {
+            "name": "Algeria - U20 Ligue",
+            "slug": "algeria-u20-ligue"
+          },
+          "date": "2027-01-02T08:00:00Z",
           "keys": [
             "away",
             "awayId",
@@ -440,42 +440,18 @@
     "errors": [
       {
         "event_ids": [
-          "72221566",
-          "72897492",
-          "73928228",
-          "73928230",
           "73296556",
           "73928232",
           "78121768",
-          "29231197624",
+          "28551915724",
+          "32274892890",
           "32080145205",
-          "32274892890"
+          "29231197624",
+          "75395192",
+          "78205370",
+          "72897494"
         ],
         "stage": "odds_multi",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "72221566",
-        "stage": "odds_fallback",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "72897492",
-        "stage": "odds_fallback",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "73928228",
-        "stage": "odds_fallback",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "73928230",
-        "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
       },
@@ -498,13 +474,7 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "29231197624",
-        "stage": "odds_fallback",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "32080145205",
+        "event_id": "28551915724",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -516,30 +486,13 @@
         "reason": "HTTPError"
       },
       {
-        "event_ids": [
-          "28551915724",
-          "78205370",
-          "75395192",
-          "72897494",
-          "78205368",
-          "12738258418",
-          "72440114",
-          "72440116",
-          "73296554",
-          "75477504"
-        ],
-        "stage": "odds_multi",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "28551915724",
+        "event_id": "32080145205",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "78205370",
+        "event_id": "29231197624",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -551,13 +504,48 @@
         "reason": "HTTPError"
       },
       {
+        "event_id": "78205370",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
         "event_id": "72897494",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
       },
       {
+        "event_ids": [
+          "78205368",
+          "13858036476",
+          "30782367485",
+          "12738258418",
+          "72440116",
+          "72440114",
+          "73296554",
+          "73349766",
+          "75477514",
+          "12815467582"
+        ],
+        "stage": "odds_multi",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
         "event_id": "78205368",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "13858036476",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "30782367485",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -569,13 +557,13 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "72440114",
+        "event_id": "72440116",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "72440116",
+        "event_id": "72440114",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -587,30 +575,7 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "75477504",
-        "stage": "odds_fallback",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_ids": [
-          "75477510",
-          "75477514",
-          "73349764",
-          "73349766",
-          "71945510",
-          "77908472",
-          "72546796",
-          "72559350",
-          "72440118",
-          "73775178"
-        ],
-        "stage": "odds_multi",
-        "status": 403,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "75477510",
+        "event_id": "73349766",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -622,13 +587,48 @@
         "reason": "HTTPError"
       },
       {
+        "event_id": "12815467582",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_ids": [
+          "75477504",
+          "75477510",
+          "73349764",
+          "14824362250",
+          "71945510",
+          "77908472",
+          "72559350",
+          "72546796",
+          "72440118",
+          "12628782034"
+        ],
+        "stage": "odds_multi",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "75477504",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "75477510",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
         "event_id": "73349764",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "73349766",
+        "event_id": "14824362250",
         "stage": "odds_fallback",
         "status": 403,
         "reason": "HTTPError"
@@ -646,161 +646,173 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "72546796",
+        "event_id": "72559350",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "72559350",
+        "event_id": "72546796",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "72440118",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "73775178",
+        "event_id": "12628782034",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_ids": [
           "73775180",
+          "73775178",
           "73062486",
-          "73775184",
           "73775182",
-          "70381814",
-          "70381816",
-          "70381818",
-          "72201814",
+          "73775184",
+          "74084668",
+          "74084674",
           "72221562",
-          "74084668"
+          "72201814",
+          "74084682"
         ],
         "stage": "odds_multi",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "73775180",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "73775178",
+        "stage": "odds_fallback",
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "73062486",
         "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "73775184",
-        "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "73775182",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "70381814",
+        "event_id": "73775184",
         "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "70381816",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "70381818",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "72201814",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "72221562",
-        "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "74084668",
         "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_ids": [
-          "74084672",
-          "74084674",
-          "74084678",
-          "74084682",
-          "77638292",
-          "73775186",
-          "31750401182",
-          "73775188",
-          "75548448",
-          "75548450"
-        ],
-        "stage": "odds_multi",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "74084672",
-        "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "74084674",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "74084678",
+        "event_id": "72221562",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "72201814",
+        "stage": "odds_fallback",
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "74084682",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_ids": [
+          "74084678",
+          "70381816",
+          "74084672",
+          "77638292",
+          "70381818",
+          "70381814",
+          "73775186",
+          "14571389248",
+          "13153797325",
+          "73775188"
+        ],
+        "stage": "odds_multi",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "74084678",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "70381816",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "74084672",
+        "stage": "odds_fallback",
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "77638292",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "70381818",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "70381814",
+        "stage": "odds_fallback",
+        "status": 403,
         "reason": "HTTPError"
       },
       {
         "event_id": "73775186",
         "stage": "odds_fallback",
-        "status": 429,
+        "status": 403,
         "reason": "HTTPError"
       },
       {
-        "event_id": "31750401182",
+        "event_id": "14571389248",
+        "stage": "odds_fallback",
+        "status": 403,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "13153797325",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -812,8 +824,19 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "75548448",
-        "stage": "odds_fallback",
+        "event_ids": [
+          "75548450",
+          "75548448",
+          "75548452",
+          "75548454",
+          "77277828",
+          "77277768",
+          "13859007580",
+          "77760788",
+          "78113654",
+          "77638296"
+        ],
+        "stage": "odds_multi",
         "status": 429,
         "reason": "HTTPError"
       },
@@ -824,36 +847,13 @@
         "reason": "HTTPError"
       },
       {
-        "event_ids": [
-          "75548452",
-          "77277768",
-          "77277828",
-          "75548454",
-          "77760750",
-          "77760788",
-          "72225526",
-          "72741024",
-          "73062488",
-          "74201162"
-        ],
-        "stage": "odds_multi",
+        "event_id": "75548448",
+        "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
       },
       {
         "event_id": "75548452",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "77277768",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "77277828",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -865,7 +865,19 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "77760750",
+        "event_id": "77277828",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "77277768",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "13859007580",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -877,7 +889,54 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "72225526",
+        "event_id": "78113654",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "77638296",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_ids": [
+          "72478818",
+          "75049184",
+          "78113670",
+          "73062488",
+          "72741024",
+          "72225526",
+          "78113660",
+          "72477718",
+          "75049170",
+          "74201162"
+        ],
+        "stage": "odds_multi",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "72478818",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "75049184",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "78113670",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "73062488",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -889,7 +948,25 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "73062488",
+        "event_id": "72225526",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "78113660",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "72477718",
+        "stage": "odds_fallback",
+        "status": 429,
+        "reason": "HTTPError"
+      },
+      {
+        "event_id": "75049170",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -902,35 +979,29 @@
       },
       {
         "event_ids": [
-          "74201168",
+          "78113666",
           "74201170",
-          "77638296",
           "77638298",
           "75834538",
-          "72477718",
-          "72478818",
-          "78113654",
-          "78113660",
-          "78113666"
+          "77760750",
+          "74201168",
+          "77916246",
+          "78073742",
+          "73294960",
+          "76638980"
         ],
         "stage": "odds_multi",
         "status": 429,
         "reason": "HTTPError"
       },
       {
-        "event_id": "74201168",
+        "event_id": "78113666",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
       },
       {
         "event_id": "74201170",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "77638296",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -948,66 +1019,13 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "72477718",
+        "event_id": "77760750",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
       },
       {
-        "event_id": "72478818",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "78113654",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "78113660",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "78113666",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_ids": [
-          "78113670",
-          "75049170",
-          "75049184",
-          "77916246",
-          "13859007580",
-          "78073742",
-          "73293462",
-          "73294198",
-          "73294200",
-          "73294206"
-        ],
-        "stage": "odds_multi",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "78113670",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "75049170",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "75049184",
+        "event_id": "74201168",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -1019,37 +1037,19 @@
         "reason": "HTTPError"
       },
       {
-        "event_id": "13859007580",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
         "event_id": "78073742",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
       },
       {
-        "event_id": "73293462",
+        "event_id": "73294960",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
       },
       {
-        "event_id": "73294198",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "73294200",
-        "stage": "odds_fallback",
-        "status": 429,
-        "reason": "HTTPError"
-      },
-      {
-        "event_id": "73294206",
+        "event_id": "76638980",
         "stage": "odds_fallback",
         "status": 429,
         "reason": "HTTPError"
@@ -1057,7 +1057,7 @@
     ]
   },
   "quota_budget": {
-    "generated_at": "2027-01-01T19:51:18Z",
+    "generated_at": "2027-01-02T06:10:48Z",
     "api": "odds-api.io",
     "role": "feed",
     "env_var": "BET365_MAX_ODDS_CALLS",
